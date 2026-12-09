@@ -1,5 +1,21 @@
 # RGS django spatial
 
+> **Verhuisd.** Dit pakket staat sinds versie 0.15.0 in de repo
+> [rgs-django-utils](https://github.com/GetThePointGit/rgs-django-utils), onder
+> [`packages/rgs-django-spatial`](https://github.com/GetThePointGit/rgs-django-utils/tree/main/packages/rgs-django-spatial),
+> met de volledige historie. De pakketnaam (`rgs-django-spatial`) en de
+> importnaam (`rgs_django_spatial`) zijn gelijk gebleven.
+>
+> Deze repo is gearchiveerd. De tags tot en met `v0.14.0` blijven hier
+> beschikbaar; nieuwe versies krijgen in de nieuwe repo de tag
+> `rgs-django-spatial@x.y.z`. Een git-pin op een nieuwe versie:
+>
+> ```toml
+> rgs-django-spatial = { git = "https://github.com/GetThePointGit/rgs-django-utils.git", tag = "rgs-django-spatial@0.15.0", subdirectory = "packages/rgs-django-spatial" }
+> ```
+>
+> Issues en pull requests horen in de nieuwe repo.
+
 
 Datamodel en functies om met (configureerbare) kaarten in de frontend te werken.
 

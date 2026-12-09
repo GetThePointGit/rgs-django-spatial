@@ -104,7 +104,9 @@ rgs-django-utils = { path = "../rgs-django-utils", editable = true }
 
 [feature.prod.pypi-dependencies]
 # Reproduceerbare pinned build voor Docker / CI — geen sibling-checkout nodig.
-rgs-django-utils = { git = "https://github.com/GetThePointGit/rgs-django-utils.git", branch = "main" }
+# Op de laatste tag van vóór de verhuizing: op `main` van rgs-django-utils
+# staat het pakket sinds 0.20.0 onder packages/ en niet meer in de root.
+rgs-django-utils = { git = "https://github.com/GetThePointGit/rgs-django-utils.git", tag = "v0.19.0" }
 
 [feature.prod.tasks]
 echo_info = "echo $PATH"
